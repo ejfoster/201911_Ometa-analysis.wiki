@@ -7,27 +7,17 @@ I want the meta-analysis will help to determine how organic amendments fall with
 
 Manuscripts within the special issue will focus on a range of technologies for carbon dioxide removal from the atmosphere.
 
-#### Information from the Editor
-
-Dear All,
-I am writing with regards to a special issue of Interface Focus on carbon dioxide removal. Many thanks for agreeing to contribute to the journal.
-
-Submissions can be either review or research articles. Please try and keep the length below 8,000 words. Articles should be uploaded [here].
-
-The deadline for submission is 31 August 2019, although we would welcome receiving your paper at any time before this date. More information about the journal and submission process can be found [here].
-
-Please do not hesitate to contact me if you have any questions and we very much look forward to receiving your paper.
-
-Tim
+#### Notes from the Editor
+* This will be a special issue of Interface Focus on carbon dioxide removal.
+* Submissions can be either review or research articles <8,000 words. Articles should be uploaded here: https://mc.manuscriptcentral.com/rsfs.
+* The deadline for submission is 31 December 2019 or before.
+* More information about the journal and submission process can be found here: http://rsfs.royalsocietypublishing.org/.
 
 Dr TJP Holt
 Senior Publishing Editor
 
 T +44 20 7451 2649
-Web   Journal of the Royal Society Interface
-             Interface Focus
-             Notes and Records
-
+Journal of the Royal Society Interface: Interface Focus
 
 The Royal Society
 6-9 Carlton House Terrace
