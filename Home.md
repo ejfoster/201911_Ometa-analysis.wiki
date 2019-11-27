@@ -1,4 +1,4 @@
-Welcome to the 201911_Ometa-analysis wiki! This a collaboration of soil scientists at Purdue and Colorado State Universities.
+Welcome to the 201911_Ometa-analysis wiki! This a collaboration of soil scientists at Purdue and Colorado State Universities to analyze the impacts of organic amendments on carbon capture and stabilization in agricultural soils.
 
 ####  Initial paper invitation
 This is an invited paper on organic amendments. Jane Zelikova is putting together this special issue on Carbon Dioxide Removal (and soil carbon for the open-access Journal of the Royal Society: Interface Focus (for "cross-disciplinary research at the interface between the physical and life sciences"). She invited me to write a review, opinion, or meta-analysis of a global perspective of organic amendments. I think a meta-analysis would contribute the most, and it is due end of Dec 2019.
